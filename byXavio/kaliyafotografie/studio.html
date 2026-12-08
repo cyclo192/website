@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kaliya Studio · Kaliya Fotografie</title>
+<meta name="description" content="Kaliya Fotografie uit Purmerend: zwangerschap, newborn, gezin, portret, branding en bruiloften. Persoonlijk, warm en met oog voor detail.">
+<meta name="theme-color" content="#f6f0e7">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f0e7;--paper2:#ede3d4;--ink:#2a1f17;--olive:#8a6440;--olive2:#4b3527;--sand:#c29b5c;--mute:#7a6a5c;--line:#e0d3c0;--white:#fcf8f2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 17px/1.7 Outfit,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.2vw,4.4rem)}
+h2 i,h1 i{font-weight:400;color:var(--olive)}
+.lab{display:inline-flex;align-items:center;gap:12px;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--olive)}
+.lab::before{content:"";width:28px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:500;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;padding:17px 28px;background:var(--olive2);color:var(--white);border:1px solid var(--olive2);transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--olive2)}
+.btn.l{background:transparent;color:var(--white);border-color:rgba(251,248,242,.6)}
+.btn.l:hover{background:var(--white);color:var(--ink)}
+.btn svg{width:18px;height:18px}
+
+.notice{background:var(--olive2);color:#efe4d3;font-size:.76rem;letter-spacing:.08em;text-align:center;padding:8px 16px}
+
+/* nav */
+header{position:absolute;left:0;right:0;z-index:20;color:var(--white)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:26px 0}
+.logo{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:Cormorant,serif;font-weight:500;font-size:2rem;letter-spacing:.32em}
+.logo span{font-size:.6rem;letter-spacing:.5em;text-transform:uppercase;margin-top:6px;opacity:.85}
+.links{display:flex;gap:34px;list-style:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.links a{text-decoration:none;opacity:.9}
+.links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.menu{display:none;width:44px;height:44px;align-items:center;justify-content:center}
+.menu svg{width:26px;height:26px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;color:var(--white);isolation:isolate}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(33,22,14,.45) 0%,rgba(33,22,14,0) 30%,rgba(33,22,14,.15) 55%,rgba(33,22,14,.78) 100%)}
+.hero .wrap{padding:0 0 70px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(3.4rem,9vw,8.4rem);font-weight:400}
+.hero h1 i{color:#ecd9b4}
+.hero p{max-width:400px;font-size:1.05rem;opacity:.92;margin-bottom:26px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.frame{position:absolute;top:110px;right:20px;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;writing-mode:vertical-rl;opacity:.75}
+
+/* marquee */
+.ticker{background:var(--ink);color:#efe4d3;overflow:hidden;white-space:nowrap;padding:18px 0}
+.ticker div{display:inline-flex;gap:48px;animation:tick 40s linear infinite;font-family:Cormorant,serif;font-style:italic;font-size:1.6rem}
+.ticker span::after{content:"✦";font-style:normal;font-size:.8rem;margin-left:48px;color:var(--sand);vertical-align:middle}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+
+section{padding:120px 0}
+
+/* intro */
+.intro{display:grid;grid-template-columns:5fr 7fr;gap:70px;align-items:center}
+.intro .pic{position:relative}
+.intro .pic img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.intro .pic small{position:absolute;left:-14px;bottom:30px;background:var(--paper);padding:10px 16px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+.intro h2{margin:18px 0 26px}
+.intro p{color:#4d4036;max-width:560px;margin-bottom:16px}
+.intro .sig{font-family:Cormorant,serif;font-style:italic;font-size:2rem;color:var(--olive);margin-top:10px}
+
+/* portfolio filmstrip */
+.port{background:var(--paper2)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.head p{max-width:380px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:110px;gap:16px}
+.ph{position:relative;overflow:hidden;cursor:zoom-in;background:#ddd0bc}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.04)}
+.ph figcaption{position:absolute;left:14px;bottom:12px;color:var(--white);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.ph .n{position:absolute;top:12px;right:14px;color:var(--white);font-size:.7rem;letter-spacing:.2em;opacity:.85}
+.g1{grid-column:1/6;grid-row:span 5}.g2{grid-column:6/13;grid-row:span 3}.g3{grid-column:6/9;grid-row:span 2}.g4{grid-column:9/13;grid-row:span 2}
+.g5{grid-column:1/5;grid-row:span 3}.g6{grid-column:5/13;grid-row:span 3}
+
+/* shoots */
+.shoots{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.shoot{padding:40px 34px 44px;border-bottom:1px solid var(--line)}
+.shoot+.shoot{border-left:1px solid var(--line)}
+.shoot .no{font-family:Cormorant,serif;font-size:1.2rem;color:var(--sand)}
+.shoot h3{font-size:2.1rem;margin:10px 0 14px}
+.shoot p{color:var(--mute);margin-bottom:18px}
+.shoot ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.shoot li{font-size:.78rem;letter-spacing:.06em;border:1px solid var(--line);padding:6px 12px;border-radius:999px}
+
+/* actie */
+.actie{background:var(--olive2);color:#f1e8da;padding:0}
+.actie .wrap{display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.actie .txt{padding:90px 60px 90px 0;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.actie .lab{color:#d4b47e}
+.actie h2 i{color:#e2c48e}
+.actie ul{list-style:none;display:grid;gap:10px}
+.actie li{display:flex;gap:12px;align-items:baseline}
+.actie li::before{content:"✦";color:var(--sand);font-size:.8rem}
+.actie .img{position:relative;margin-right:calc((100vw - min(1280px,100vw - 40px))/-2)}
+.actie .img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* prijzen */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
+.card{background:var(--white);padding:40px 34px;display:flex;flex-direction:column;gap:14px;border:1px solid var(--line);position:relative}
+.card.top{background:var(--ink);color:#f1e8da;border-color:var(--ink)}
+.card .tag{position:absolute;top:-13px;left:34px;background:var(--sand);color:var(--ink);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;padding:5px 12px;font-weight:500}
+.card h3{font-size:2.3rem}
+.card .dur{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sand)}
+.card ul{list-style:none;display:grid;gap:8px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);flex:1}
+.card.top ul{border-color:#4a3a2d}
+.card li{display:flex;gap:10px}
+.card li svg{flex:none;width:18px;height:18px;margin-top:5px;stroke:var(--olive)}
+.card.top li svg{stroke:var(--sand)}
+.card .prijs{font-family:Cormorant,serif;font-style:italic;font-size:1.5rem}
+.extra{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.extra div{border:1px solid var(--line);padding:26px 30px}
+.extra b{font-family:Cormorant,serif;font-weight:500;font-size:1.5rem;display:block;margin-bottom:6px}
+.extra p{color:var(--mute);font-size:.95rem}
+
+/* bruiloft */
+.wed{display:grid;grid-template-columns:6fr 5fr;gap:70px;align-items:center}
+.wed .pic img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.rate{list-style:none;margin:28px 0}
+.rate li{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.rate li::after{content:"";order:2}
+.rate .u{font-family:Cormorant,serif;font-size:1.9rem;font-weight:500}
+.rate .d{color:var(--mute);font-size:.92rem}
+.rate .p{font-family:Cormorant,serif;font-size:1.9rem;color:var(--olive)}
+.wed .note{color:var(--mute);font-size:.95rem;margin-bottom:24px}
+.instant{background:var(--paper2);padding:22px 26px;border-left:2px solid var(--sand);margin-bottom:28px}
+.instant b{font-weight:500}
+
+/* studio */
+.studio{position:relative;color:var(--white);padding:160px 0;isolation:isolate;text-align:center}
+.studio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.studio::after{content:"";position:absolute;inset:0;background:rgba(38,26,17,.62);z-index:-1}
+.studio .lab{color:#e2c48e;justify-content:center}
+.studio h2{margin:20px auto 22px;max-width:800px}
+.studio h2 i{color:#e2c48e}
+.studio p{max-width:560px;margin:0 auto 30px;opacity:.9}
+
+/* voorwaarden + contact */
+.terms{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.terms div{padding-top:18px;border-top:1px solid var(--ink)}
+.terms b{font-weight:500;display:block;margin-bottom:6px}
+.terms p{color:var(--mute);font-size:.95rem}
+.contact{background:var(--ink);color:#efe4d3}
+.contact .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:70px}
+.contact h2 i{color:#e2c48e}
+.contact .lab{color:#d4b47e}
+.cl{list-style:none;display:grid;gap:4px;margin-top:34px}
+.cl a{display:flex;align-items:center;gap:16px;text-decoration:none;padding:16px 0;border-bottom:1px solid #45362a;font-size:1.1rem}
+.cl a:hover{color:#e2c48e}
+.cl svg{width:22px;height:22px;stroke:#d4b47e;flex:none}
+.hours{background:#362920;padding:40px}
+.hours h3{font-size:1.9rem;margin-bottom:18px}
+.hours dl{display:grid;grid-template-columns:1fr auto;gap:12px 20px}
+.hours dt{color:#c1b2a0}
+.hours dd{text-align:right}
+.hours small{display:block;margin-top:22px;color:#c1b2a0;font-size:.9rem}
+footer{background:var(--ink);color:#9c8c7b;font-size:.82rem;border-top:1px solid #45362a;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#d4b47e}
+
+/* whatsapp + lightbox */
+.wa{position:fixed;right:20px;bottom:20px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.lb{position:fixed;inset:0;background:rgba(24,17,11,.94);z-index:60;display:none;align-items:center;justify-content:center;padding:30px}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:92vw;object-fit:contain}
+.lb button{position:absolute;top:18px;right:18px;width:48px;height:48px;color:#fff}
+.lb button svg{width:28px;height:28px}
+
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  section{padding:84px 0}
+  .links{position:fixed;inset:0;background:var(--olive2);flex-direction:column;align-items:center;justify-content:center;gap:28px;font-size:1rem;display:none}
+  .links.open{display:flex}
+  .menu{display:flex;position:relative;z-index:30}
+  .hero .wrap{grid-template-columns:1fr;padding-bottom:50px}
+  .frame{display:none}
+  .intro,.wed,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .shoots,.pk,.extra{grid-template-columns:1fr}
+  .shoot+.shoot{border-left:0}
+  .terms{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1{grid-column:1/2;grid-row:span 3}.g2{grid-column:2/3;grid-row:span 2}.g3,.g4{grid-column:span 1;grid-row:span 1}
+  .g4{grid-column:2/3}.g5{grid-column:1/2;grid-row:span 2}.g6{grid-column:1/3;grid-row:span 2}
+  .actie .wrap{grid-template-columns:1fr}
+  .actie .txt{padding:70px 0 40px}
+  .actie .img{margin:0 -20px;height:340px}
+}
+@media (max-width:560px){.terms{grid-template-columns:1fr}.hours{padding:28px}}
+
+.links a[aria-current=page]{opacity:1;text-decoration:underline;text-underline-offset:6px;text-decoration-color:var(--sand)}
+.hero.sub{min-height:64svh}
+.hero.sub .wrap{grid-template-columns:1fr;padding-bottom:56px}
+.hero.sub h1{font-size:clamp(3rem,7vw,6rem)}
+.hero.sub p{max-width:560px;margin:14px 0 0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;color:var(--white)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(33,22,14,.75))}
+.tile span{position:absolute;left:24px;bottom:22px;z-index:1;font-family:Cormorant,serif;font-size:2rem;line-height:1}
+.tile small{display:block;font-family:Outfit,sans-serif;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#e2c48e;margin-top:8px}
+.studio.first{min-height:100svh;display:grid;place-items:center;padding:140px 0 100px}
+.more{margin-top:26px}
+@media (max-width:960px){.tiles{grid-template-columns:1fr}.tile{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<div class="notice">Redesign-concept door byXavio · met de echte foto's en teksten van Kaliya Fotografie</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><b>KALIYA</b><span>Fotografie</span></a>
+    <ul class="links" id="links"><li><a href="index.html">Home</a></li><li><a href="over.html">Over</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="shoots.html">Shoots</a></li><li><a href="prijzen.html">Prijzen</a></li><li><a href="studio.html" aria-current="page">Studio</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <button class="menu" id="menu" aria-label="Menu openen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section class="studio first">
+  <img src="img/blauw-laan.jpg" alt="" loading="lazy">
+  <div class="wrap rv">
+    <span class="lab">Een nieuw hoofdstuk · Kaliya Studio</span>
+    <h2>De eerste deur <i>is geopend</i></h2>
+    <p>Kaliya Fotografie krijgt een eigen studio in Purmerend. De sleutel is binnen en achter de schermen wordt hard gewerkt aan de inrichting. De openingsdatum volgt binnenkort.</p>
+    <a class="btn l" href="https://instagram.com/kaliyafotografie" target="_blank" rel="noopener">Volg de weg naar de opening</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Kaliya Fotografie · KvK 42157453 · Redesign-concept, foto's en teksten van kaliyafotografie.nl</span><span>Concept door <a href="https://byxavio.nl">byXavio</a></span></div></footer>
+
+<a class="wa" href="https://wa.me/31616558945" target="_blank" rel="noopener" aria-label="WhatsApp Kaliya Fotografie"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script>
+const m=document.getElementById('menu'),l=document.getElementById('links');
+m.onclick=()=>{const o=l.classList.toggle('open');m.setAttribute('aria-expanded',o)};
+if(document.getElementById('lb')){const lb=document.getElementById('lb'),li=document.getElementById('lbi');
+document.querySelectorAll('.ph').forEach(f=>f.onclick=()=>{const i=f.querySelector('img');li.src=i.src;li.alt=i.alt;lb.classList.add('on')});
+lb.onclick=e=>{if(e.target!==li)lb.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')})}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
