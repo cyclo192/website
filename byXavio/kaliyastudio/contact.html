@@ -200,7 +200,11 @@ footer .logo b{color:var(--white)}footer .logo small{color:#bfae9a}
 @media (max-width:980px){
  section{padding:80px 0}
  .menu{display:block;position:relative;z-index:70}
- .links{position:fixed;inset:0;background:var(--cream);flex-direction:column;justify-content:center;gap:24px;font-size:1.2rem;display:none;z-index:65}
+ header .logo{position:relative;z-index:70}
+ header{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--cream)}
+ .links{position:fixed;top:0;left:0;width:100vw;height:100dvh;background:var(--cream);color:var(--ink);flex-direction:column;justify-content:center;align-items:center;gap:22px;font-family:Marcellus,serif;font-size:1.1rem;letter-spacing:.14em;text-transform:uppercase;display:none;z-index:65;padding:100px 24px 40px;overflow:auto}
+ .links a{color:var(--ink)}
+ .links .btn{color:var(--white);margin-top:10px}
  .links.open{display:flex}
  .duo,.split,.phero .wrap,.book,.contact,.partners{grid-template-columns:1fr;gap:34px}
  .phero .ph{justify-self:start;max-height:420px}
@@ -257,7 +261,8 @@ footer .logo b{color:var(--white)}footer .logo small{color:#bfae9a}
 <a class="wa" href="https://wa.me/31616558945?text=Hoi%20Kaliya%20Studio%21%20Ik%20heb%20een%20vraag." target="_blank" rel="noopener" aria-label="Stuur Kaliya Studio een WhatsApp-bericht"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
 <script>
 const m=document.getElementById('menu'),l=document.getElementById('links');
-m.onclick=()=>{const o=l.classList.toggle('open');m.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+const mi=m.innerHTML,mx=mi.replace(/<path[^>]*>/,'<path d="M6 6l12 12M18 6L6 18"/>');
+m.onclick=()=>{const o=l.classList.toggle('open');m.setAttribute('aria-expanded',o);m.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');m.innerHTML=o?mx:mi;document.body.style.overflow=o?'hidden':''};
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 </script>
